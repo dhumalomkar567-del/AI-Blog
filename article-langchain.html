@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LangChain | NovaMind AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor cursor-dot"></div>
+    <div class="cursor cursor-ring"></div>
+
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="index.html" class="brand" aria-label="NovaMind AI home">
+          <span class="brand-mark">N</span>
+          <span>NovaMind AI</span>
+        </a>
+        <div class="nav-links">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#featured">Featured</a>
+          <a href="index.html#topics">Topics</a>
+          <a href="index.html#newsletter">Newsletter</a>
+        </div>
+        <a href="index.html#newsletter" class="button button-primary">Subscribe</a>
+      </nav>
+    </header>
+
+    <main class="container article-page">
+      <section class="article-hero reveal">
+        <div class="eyebrow">LangChain</div>
+        <h1>Using LangChain to build structured, measurable AI application flows</h1>
+        <p>
+          The value of LangChain is not in abstraction alone; it is in making LLM application design more operational and testable.
+        </p>
+      </section>
+
+      <article class="single-article reveal">
+        <img src="assets/langchain.svg" alt="LangChain architecture" />
+        <div class="article-body">
+          <p>
+            LLM systems become more robust when developers break them into explicit stages: retrieval, reasoning, prompt shaping, tool use, and validation. LangChain makes those stages easier to compose and maintain.
+          </p>
+          <p>
+            In real production settings, this helps teams deliver AI workflows that are explainable, observable, and easier to improve over time. Instead of a monolithic prompt, teams design a pipeline with testable checkpoints.
+          </p>
+          <h2>Best practices</h2>
+          <ul>
+            <li>Keep chains modular and versioned</li>
+            <li>Evaluate outputs with real-world tasks</li>
+            <li>Capture tool execution traces for debugging</li>
+            <li>Design fallback controls when confidence drops</li>
+          </ul>
+          <p>
+            The strongest AI products are not the ones with the biggest prompts. They are the ones with the clearest system design and the strongest feedback loops.
+          </p>
+        </div>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container bottom-bar">
+        <p>© 2026 NovaMind AI. Built for the next wave of intelligence.</p>
+        <div class="footer-links">
+          <a href="index.html#featured">Articles</a>
+          <a href="index.html#topics">Topics</a>
+          <a href="index.html#newsletter">Newsletter</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

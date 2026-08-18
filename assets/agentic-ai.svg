@@ -1,0 +1,36 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="36" fill="#070B1A"/>
+  <circle cx="313" cy="268" r="170" fill="url(#paint0_radial)" fill-opacity="0.8"/>
+  <circle cx="890" cy="585" r="210" fill="url(#paint1_radial)" fill-opacity="0.6"/>
+  <g opacity="0.9">
+    <path d="M208 562C271 472 372 430 458 401C553 369 650 361 759 392C816 410 872 438 934 470" stroke="#7CF0FF" stroke-width="10" stroke-linecap="round"/>
+    <path d="M258 486C318 431 388 392 476 368C565 343 662 347 751 376C801 394 851 420 902 456" stroke="#60A5FA" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <g filter="url(#filter0_d)">
+    <rect x="334" y="227" width="532" height="255" rx="28" fill="#0F172A" stroke="#1E293B"/>
+    <rect x="380" y="272" width="208" height="16" rx="8" fill="#8B5CF6" fill-opacity="0.8"/>
+    <rect x="380" y="309" width="331" height="14" rx="7" fill="#E2E8F0" fill-opacity="0.7"/>
+    <rect x="380" y="338" width="286" height="14" rx="7" fill="#E2E8F0" fill-opacity="0.5"/>
+    <rect x="380" y="382" width="130" height="42" rx="21" fill="#22D3EE" fill-opacity="0.7"/>
+    <rect x="536" y="382" width="110" height="42" rx="21" fill="#A78BFA" fill-opacity="0.65"/>
+  </g>
+  <g>
+    <circle cx="226" cy="176" r="14" fill="#22D3EE"/>
+    <circle cx="930" cy="204" r="11" fill="#A78BFA"/>
+    <circle cx="1015" cy="435" r="18" fill="#7CF0FF"/>
+    <circle cx="175" cy="472" r="12" fill="#60A5FA"/>
+  </g>
+  <defs>
+    <filter id="filter0_d" x="0" y="0" width="100%" height="100%" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="25" stdDeviation="25" flood-color="#0EA5E9" flood-opacity="0.35"/>
+    </filter>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(313 268) rotate(90) scale(170)">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(890 585) rotate(90) scale(210)">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>
